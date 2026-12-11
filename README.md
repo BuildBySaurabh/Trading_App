@@ -49,6 +49,16 @@ Screenshots of the application running locally.
 <img width="1917" height="934" alt="Order History" src="https://github.com/user-attachments/assets/567f0caf-7a95-41bd-9a68-93a0211a56c1" />
 </div>
 
+---
+
+## Project Walkthrough
+
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/931a40e7-4627-4a5e-a1e1-57fb1e8bca1b"
+         width="75%"
+         controls>
+  </video>
+</div>
 
 ---
 
